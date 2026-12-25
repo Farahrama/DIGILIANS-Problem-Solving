@@ -9,5 +9,13 @@ public class MainClass {
         n.send();
         Notification s = new SmsNotification();
         s.send();
+        Shape square = new Square("Square", 4);
+        Shape rectangle = new Rectangle("Rectangle", 5, 3);
+        square.showArea();
+        rectangle.showArea();
+        Switchable t = new Television();
+        Switchable f = new Fan();
+        t.turnOn();
+        f.turnOn();
     }
 }
